@@ -21,4 +21,4 @@ npm run dev
 
 ## 打包
 
-`npm run build` 生成 `dist`。GitHub Actions 构建时自动使用仓库路径，并生成两个用于直达的静态入口文件。
+`npm run build` 生成 `dist`。GitHub Actions 将构建结果发布到 GitHub 用户站点根路径，并生成两个用于直达的静态入口文件。
