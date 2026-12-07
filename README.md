@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-访问终端提示的网址，`/assignment3` 为教学平台，`/assignment4` 为课堂考勤。
+访问终端提示的网址默认进入课堂考勤，`/assignment3` 为教学平台，`/assignment4` 为课堂考勤。
 
 ## 课堂考勤
 

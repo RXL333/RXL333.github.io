@@ -9,7 +9,7 @@ import './style.css'
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
-    { path: '/', redirect: '/assignment3' },
+    { path: '/', redirect: '/assignment4' },
     { path: '/assignment3', component: () => import('./views/LearningPage.vue') },
     { path: '/assignment4', component: () => import('./views/AttendancePage.vue') },
   ],
